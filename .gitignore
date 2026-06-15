@@ -1,0 +1,17 @@
+# caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# environments
+.env
+.venv
+env/
+venv/
+
+# IDE / OS / tooling
+.idea/
+.vscode/
+.DS_Store

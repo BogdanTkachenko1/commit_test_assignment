@@ -1,0 +1,18 @@
+# Shared conda environment for all three assignments.
+name: commit-assignments
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - joblib
+  - matplotlib
+  - seaborn
+  - jupyterlab
+  - notebook
+  - ipykernel
+  - pytest
+  - pytorch
