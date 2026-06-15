@@ -15,3 +15,7 @@ venv/
 .idea/
 .vscode/
 .DS_Store
+
+# raw assignment datasets (not redistributed)
+2-regression-tabular/data/train.csv
+2-regression-tabular/data/hidden_test.csv
